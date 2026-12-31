@@ -1,0 +1,11 @@
+Package: com.example.snowdock
+Name: SnowDock
+Version: 2.1
+Architecture: iphoneos-arm64
+Description: Снег, гирлянда и снегоуборщик на доке
+Maintainer: me
+Author: me
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.example.docksnow
+Replaces: com.example.docksnow
